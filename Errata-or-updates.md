@@ -10,4 +10,4 @@ adduser student99
 passwd student99   # you need to type password for the user.
 ```
 * P.15: Task 4.1 ii) We are not using telnet service. Change **telnet** to **ssh**. By default ssh is enabled in your machine and you do not need to restart xinetd as written in your workbook. Note: The service daemon for vsftp and ssh are `vsftpd` and `sshd` respectively. 
-* P.16: rlogin is obsolete and please complete this page 
+* P.16: `rlogin` is obsolete and please complete this page of workbook using [Task 4.2 - SSH with public key](./Task-4.2---SSH-with-public-key)
