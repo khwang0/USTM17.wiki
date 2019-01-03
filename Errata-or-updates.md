@@ -1,0 +1,13 @@
+* P.4: Task 1.3 d) Instead of using telnet, we use ssh instead. Type `ssh itc1??` to connect to machine `itc1??`. Replace ?? by some numbers from 01 to 40.
+* P.7: Task 2.4. The EEE network address 143.89.44.0 is forbidden from access. Thus, we assume that the machine itc136 is indeed the entire EEE network. 
+* P.7: Task 2.4. Add the word *only* after each of the sub-tasks. E.g. 2.4.1. access all EEE network's machine only.
+* P.10: Task 3.1 (ii) has been finished for you already.
+* P.11: Before perform 3.1.2, type `domainname domain1??`.
+* P.14: Cross out the first server `eesvr4.ee.ust.hk`.
+* P.15: Task 4.1. (i) Note that root is not allowed to use ftp service for security purpose. To verify ftp is really working, you need to add a normal user account first. If you are using itc99, please add an account student99 by the following command and use this account to login to your ftp service.
+```
+adduser student99
+passwd student99   # you need to type password for the user.
+```
+* P.15: Task 4.1 ii) We are not using telnet service. Change **telnet** to **ssh**. By default ssh is enabled in your machine and you do not need to restart xinetd as written in your workbook. Note: The service daemon for vsftp and ssh are `vsftpd` and `sshd` respectively. 
+* P.16: rlogin is obsolete and please complete this page 
