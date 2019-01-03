@@ -14,3 +14,6 @@ passwd student99   # you need to type password for the user.
 * P.18: Task 5.2 Change the word **Countercheck** to **Edit**
 * P.18: Task 5.3 Use ssh instead of telnet.
 * P.19: Before performing the task, stop your iptable in both server and client by `service iptables stop`
+* P.23: Change Q4 answers `rsh` to `ssh`, `rlogin` to `slogin`, `rcp` to `scp`.
+* P.24: Change Q7 answers `rexec` to `ssh`, `rlogin` to `slogin`, `rcp` to `scp`. 
+
