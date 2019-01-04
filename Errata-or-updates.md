@@ -6,6 +6,7 @@
 * P.9: Task 2.8 To carry out the tasks, you need another machine to remote access your computer. You can do it with a partner or remote access another machine using ssh with another terminal.
 * P.10: Task 3.1 (ii) has been finished for you already.
 * P.11: Before perform 3.1.2, type `domainname domain1??`.
+* P.12: Task 3.1.6.7, add a dot (.) below `set type=ns`.
 * P.14: Cross out the first server `eesvr4.ee.ust.hk`.
 * P.15: Task 4.1. (i) Note that root is not allowed to use ftp service for security purpose. To verify ftp is really working, you need to add a normal user account first. If you are using itc99, please add an account student99 by the following command and use this account to login to your ftp service.
 ```
