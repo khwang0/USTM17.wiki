@@ -19,6 +19,7 @@
 | | | to obtain a current list of root name server. | `nslookup` > `set type=NS` > `.` | press `Ctrl-D` to stop it | 
 |NA | `dig` | domain information groper - to find out all information related to a specific domain. | `dig` | | 
 |NA| `traceroute` | to trace the route to a destination using ICMP protocol | `traceroute -I HOST_IP` | alternatively you can use `tcptraceroute` if the router block ICMP protocol. |
+|NA | `whois` | to find out the owner of a particular IP address | `whois HOST_IP` | | 
 |NA| `vsftpd` | FTP server. For demostration purpose. | start by `/etc/init.d/vsftpd start` | remember to turn of iptables first. Also, root account in ftp is denied by default for security purpose. |
 |12|`ssh-keygen` | Generate ssh public key. | `ssh-keygen` | A pair of public-private key will be generated in the folder `~/.ssh`|
 |12|`scp` | Copy file to a remote machine securely | `scp FILE_TO_COPY USERNAME@HOST:./` | `-r` if you want to copy a folder | 
