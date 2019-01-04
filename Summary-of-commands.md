@@ -14,9 +14,12 @@
 | | | to remove a rule | `route del default` | delete the default routing rule |
 |NA |`tcpdump` | to monitor incoming/outgoing traffics | `tcpdump tcp port ftp` | listen to all tcp ingress traffic into port 21 or outgoing traffic to port 21 of a remote host |
 |6| `named-bootconf` | a scripting file that converts a `named.boot` file to `named.conf` | `named-bootconf < named.boot > /var/named/chroot/etc/named.conf` | |
+|6| `named` | a system service - DNS server | to start it manually `/etc/init.d/named start` | config file is stored at `/etc/named.conf` |
 |6| `nslookup` | to check the operation of name server setup. | `nslookup` or `nslookup www.example.com` | |
 | | | to obtain a current list of root name server. | `nslookup` > `set type=NS` > `.` | press `Ctrl-D` to stop it | 
-| | `dig` | to find out all information related to a specific domain. | `dig` | | 
+|NA | `dig` | domain information groper - to find out all information related to a specific domain. | `dig` | | 
+|NA| `traceroute` | to trace the route to a destination using ICMP protocol | `traceroute -I HOST_IP` | alternatively you can use `tcptraceroute` if the router block ICMP protocol. |
+
 
 
 
