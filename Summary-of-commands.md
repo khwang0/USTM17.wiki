@@ -12,4 +12,11 @@
 | | | to add a routing rule | `route add -host HOST_IP gw GATEWAY_IP` or `route add -net NET_IP/24 gw GATEWAY_IP`| /24 means 24-bits of subnet mask|
 | | | to add a denying rule | `route add -host IP_ADD reject` | | 
 | | | to remove a rule | `route del default` | delete the default routing rule |
-| |`tcpdump` | to monitor incoming/outgoing traffics | `tcpdump tcp port ftp` | listen to all tcp ingress traffic into port 21 or outgoing traffic to port 21 of a remote host |
+|NA |`tcpdump` | to monitor incoming/outgoing traffics | `tcpdump tcp port ftp` | listen to all tcp ingress traffic into port 21 or outgoing traffic to port 21 of a remote host |
+|6| `named-bootconf` | a scripting file that converts a `named.boot` file to `named.conf` | `named-bootconf < named.boot > /var/named/chroot/etc/named.conf` | |
+|6| `nslookup` | to check the operation of name server setup. | `nslookup` or `nslookup www.example.com` | |
+| | | to obtain a current list of root name server. | `nslookup` > `set type=NS` > `.` | press `Ctrl-D` to stop it | 
+| | `dig` | to find out all information related to a specific domain. | `dig` | | 
+
+
+
