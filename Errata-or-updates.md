@@ -1,6 +1,9 @@
 * P.4: Task 1.3 d) Instead of using telnet, we use ssh instead. Type `ssh itc1??` to connect to machine `itc1??`. Replace ?? by some numbers from 01 to 40.
 * P.7: Task 2.4. The EEE network address 143.89.44.0 is forbidden from access. Thus, we assume that the machine itc136 is indeed the entire EEE network. 
 * P.7: Task 2.4. Add the word *only* after each of the sub-tasks. E.g. 2.4.1. access all EEE network's machine only.
+* P.9: Task 2.8 a) telnet to the host `ptt.cc`
+* P.9: Task 2.8 b) Type `service iptables stop` > `service vsftpd start` to make your ftp server ready.
+* P.9: Task 2.8 To carry out the tasks, you need another machine to remote access your computer. You can do it with a partner or remote access another machine using ssh with another terminal.
 * P.10: Task 3.1 (ii) has been finished for you already.
 * P.11: Before perform 3.1.2, type `domainname domain1??`.
 * P.14: Cross out the first server `eesvr4.ee.ust.hk`.
