@@ -28,7 +28,7 @@
 |14| `showmount` | To show the NFS you have shared | `showmount -e` | |
 | | | To show the NFS that are mounting | `showmount -a` | |
 |14| `mount` | To mount a remote NFS directory to your local host | `mount -t nfs HOST:/PATH LOCAL_PATH` | | | `find` | Find files that fulfill certain patterns | `find /etc -name "*rc"` | find all file with the suffix rc under the directory /etc. |
-|9 | `iptables` | Firewall. To view it. | `iptables` | |
+|9 | `iptables` | Firewall. To view it. | `iptables -L` | |
 ||| To insert a new rules | `iptables -I RH-Firewall-1-INPUT 1 -p TCP -j REJECT` | insert at the row 1 of the chain RH-Firewall-1-INPUT that rejects all TCP connection. |
 ||| To remove an existing rules | `iptables -D RH-Firewall-1-INPUT 10` | delete the 10th rules of the chain RH-Firewall-1-INPUT |
 
